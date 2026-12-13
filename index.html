@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solo Ping Pong</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="game-container">
+
+        <section id="startScreen">
+            <h1>SOLO PING PONG</h1>
+            <p class="subtitle">ONE PLAYER. ONE TABLE. ONE CHAMPION.</p>
+
+            <p>Are you ready to challenge the computer?</p>
+            <button id="menuPlayButton">PLAY</button>
+            <p class="instructions">
+                Move your mouse left and right to control your paddle.
+            </p>
+        </section>
+
+        <section id="gameScreen" hidden>
+            <h1>SOLO PING PONG</h1>
+
+            <div class="scoreboard">
+                <div>YOU <span id="player-score">0</span></div>
+                <div>CPU <span id="computer-score">0</span></div>
+            </div>
+
+            <canvas id="gameCanvas" width="400" height="600"></canvas>
+
+            <div class="controls">
+                <button id="startButton">RESTART</button>
+                <p>Move your mouse to control your paddle.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="game.js"></script>
+</body>
+</html>
